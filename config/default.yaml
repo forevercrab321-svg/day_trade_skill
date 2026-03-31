@@ -1,0 +1,18 @@
+environment: dev
+default_timezone: America/New_York
+market_open: "09:30"
+market_close: "16:00"
+no_trade_first_n_minutes: 5
+force_flatten_minutes_before_close: 10
+data:
+  cache_db: data/processed/market_cache.duckdb
+  parquet_dir: data/processed/parquet
+  adjust_prices: false
+  fill_missing: true
+execution:
+  mode: paper
+  live_mode: false
+  human_confirm_required: true
+  slippage_bps: 1.5
+  commission_per_share: 0.003
+  min_commission: 1.0

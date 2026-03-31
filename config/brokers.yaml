@@ -1,0 +1,17 @@
+default_broker: paper
+paper:
+  starting_cash: 100000
+  allow_short: true
+  partial_fill_probability: 0.05
+alpaca:
+  enabled: false
+  api_key: ""
+  secret_key: ""
+ibkr:
+  enabled: false
+  host: "127.0.0.1"
+  port: 7497
+binance:
+  enabled: false
+  api_key: ""
+  secret_key: ""

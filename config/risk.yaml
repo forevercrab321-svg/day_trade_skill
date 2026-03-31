@@ -1,0 +1,13 @@
+risk:
+  risk_per_trade_pct: 0.005
+  daily_max_loss_pct: 0.02
+  max_consecutive_losses: 3
+  max_position_notional_pct: 0.2
+  max_open_positions: 3
+  min_avg_volume: 100000
+  max_spread_bps: 20
+  kill_switch: false
+  overnight_allowed: false
+  event_blackout_windows:
+    - "08:30-08:35"
+    - "14:00-14:05"
